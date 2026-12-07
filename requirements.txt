@@ -1,0 +1,14 @@
+python-dotenv
+numpy
+pydantic
+httpx
+uvicorn
+starlette
+gradio
+chromadb
+sentence-transformers
+langchain-core
+langchain-openai
+langchain-huggingface
+mcp
+a2a-sdk

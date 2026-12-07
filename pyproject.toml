@@ -1,0 +1,27 @@
+[project]
+name = "trip-buddy"
+version = "0.1.0"
+description = "Agentic trip planner for friend groups: SQLite + RAG + tool calling + MCP + long-term memory + A2A"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# Inferred from the imports in src/. Run `uv lock` once and commit uv.lock to pin exact versions.
+dependencies = [
+    "python-dotenv",
+    "numpy",
+    "pydantic",
+    "httpx",
+    "uvicorn",
+    "starlette",
+    "gradio",
+    "chromadb",
+    "sentence-transformers",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-huggingface",
+    "mcp",
+    "a2a-sdk",
+]
+
+[dependency-groups]
+demo = ["playwright", "pillow"]   # only for scripts/make_demo_gif.py
